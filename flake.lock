@@ -228,11 +228,11 @@
         "rev": "8f9904d8cadb647cf125baaf89fe6694b526f933",
         "revCount": 1,
         "type": "git",
-        "url": "file:///home/beauv/Documents/programming/minifox"
+        "url": "ssh://forgejo@git.bjvanbemmel.nl/bjvanbemmel/minifox"
       },
       "original": {
         "type": "git",
-        "url": "file:///home/beauv/Documents/programming/minifox"
+        "url": "ssh://forgejo@git.bjvanbemmel.nl/bjvanbemmel/minifox"
       }
     },
     "nixos-hardware": {

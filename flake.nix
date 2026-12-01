@@ -24,8 +24,7 @@
       url = "github:numtide/llm-agents.nix";
     };
     minifox = {
-      # Local checkout for now; switch to the forgejo URL once pushed.
-      url = "git+file:///home/beauv/Documents/programming/minifox";
+      url = "git+ssh://forgejo@git.bjvanbemmel.nl/bjvanbemmel/minifox";
       inputs.nixpkgs.follows = "nixpkgs";
     };
   };
