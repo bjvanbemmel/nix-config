@@ -68,6 +68,7 @@ in
         "appindicatorsupport@rgcjonas.gmail.com"
         "system-monitor@gnome-shell-extensions.gcampax.github.com"
         "caffeine@patapon.info"
+        config.programs.minifox.package.extensionUuid
       ];
     };
   };

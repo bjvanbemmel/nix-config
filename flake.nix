@@ -5,6 +5,9 @@
     nixpkgs = {
       url = "nixpkgs/nixos-26.05";
     };
+    nixpkgs-unstable = {
+      url = "nixpkgs/nixos-unstable";
+    };
     home-manager = {
       url = "github:nix-community/home-manager/release-26.05";
     };
@@ -20,14 +23,20 @@
     claude-desktop-nix = {
       url = "github:numtide/llm-agents.nix";
     };
+    minifox = {
+      # Local checkout for now; switch to the forgejo URL once pushed.
+      url = "git+file:///home/beauv/Documents/programming/minifox";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
-  outputs = { self, nixpkgs, home-manager, nixvim, nixos-hardware, lanzaboote, claude-desktop-nix, ... }:
+  outputs = { self, nixpkgs, nixpkgs-unstable, home-manager, nixvim, nixos-hardware, lanzaboote, claude-desktop-nix, minifox, ... }:
   let
     lib = nixpkgs.lib;
     system = "x86_64-linux";
     profile = "framework";
     pkgs = nixpkgs.legacyPackages.${system};
+    pkgs-unstable = import nixpkgs-unstable { inherit system; config.allowUnfree = true; };
   in
   {
     nixosConfigurations = {
@@ -66,11 +75,12 @@
       "beauv" = home-manager.lib.homeManagerConfiguration {
         inherit pkgs;
         extraSpecialArgs = {
-          inherit claude-desktop-nix;
+          inherit claude-desktop-nix pkgs-unstable;
         };
 	      modules = [
 	        ./profiles/${profile}/home.nix
 	        nixvim.homeModules.nixvim
+	        minifox.homeManagerModules.default
         ];
       };
     };

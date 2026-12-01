@@ -8,7 +8,9 @@
     ../../user/app/claude/claude.nix
     ../../user/app/firefox/firefox.nix
     ../../user/app/gh/gh.nix
+    ../../user/app/learnharness/learnharness.nix
     ../../user/app/git/git.nix
+    ../../user/app/minifox/minifox.nix
     ../../user/app/mpv/mpv.nix
     ../../user/app/neovim/neovim.nix
     ../../user/app/obs/obs.nix

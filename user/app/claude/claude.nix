@@ -1,8 +1,9 @@
-{ config, pkgs, ... }:
+{ config, pkgs, pkgs-unstable, ... }:
 
 {
   programs.claude-code = {
     enable = true;
+    package = pkgs-unstable.claude-code;
     mcpServers = {
       obsidian = {
         command = "npx";
