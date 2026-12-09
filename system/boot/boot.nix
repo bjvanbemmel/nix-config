@@ -13,12 +13,10 @@
       efi.canTouchEfiVariables = true;
     };
 
-    initrd.systemd.enable = true;
     plymouth.enable = true;
 
     # Enable "Silent Boot"
     consoleLogLevel = 0;
-    initrd.verbose = false;
     kernelParams = [
       "quiet"
       "splash"

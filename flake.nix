@@ -3,22 +3,22 @@
 
   inputs = {
     nixpkgs = {
-      url = "nixpkgs/nixos-26.05";
+      url = "nixpkgs/nixos-26.11";
     };
     nixpkgs-unstable = {
       url = "nixpkgs/nixos-unstable";
     };
     home-manager = {
-      url = "github:nix-community/home-manager/release-26.05";
+      url = "github:nix-community/home-manager/release-26.11";
     };
     nixvim = {
-      url = "github:nix-community/nixvim/nixos-26.05";
+      url = "github:nix-community/nixvim/nixos-26.11";
     };
     nixos-hardware = {
       url = "github:NixOS/nixos-hardware/master";
     };
     lanzaboote = {
-      url = "github:nix-community/lanzaboote/v0.4.2";
+      url = "github:nix-community/lanzaboote/v1.2.0";
     };
     claude-desktop-nix = {
       url = "github:numtide/llm-agents.nix";
