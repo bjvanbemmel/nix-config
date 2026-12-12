@@ -11,6 +11,13 @@
           proxyPass = "http://10.139.57.1:8080/";
         };
       };
+      "isbeau.free" = {
+        forceSSL = true;
+        enableACME = true;
+        locations."/" = {
+          root = "/web/isbeau.free";
+        };
+      };
       "prowlarr.bjvanbemmel.nl" = {
         forceSSL = true;
         enableACME = true;

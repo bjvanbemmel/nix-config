@@ -44,22 +44,22 @@ in
     };
   };
 
-  services.gitea-actions-runner = {
-    package = pkgs.forgejo-runner;
-    instances.default = {
-      enable = true;
-      name = "prometheus";
-      url = "http://localhost:3000/";
-      settings = {};
-      token = "LKxvLef-6lshZS-taBOVQWWUZCSLa30eA5Bnuht2hfB"; # Use agentix
-      labels = [
-          "ubuntu-latest:docker://golang:1.26.6-alpine"
-          "ubuntu-22.04:docker://golang:1.26.6-alpine"
-          "ubuntu-20.04:docker://golang:1.26.6-alpine"
-          "ubuntu-latest:docker://node:26-alpine"
-          "ubuntu-22.04:docker://node:26-alpine"
-          "ubuntu-20.04:docker://node:26-alpine"
-      ];
-    };
-  };
+  # services.forgejo-runner = {
+  #   package = pkgs.forgejo-runner;
+  #   instances.default = {
+  #     enable = true;
+  #     name = "prometheus";
+  #     url = "http://localhost:3000/";
+  #     settings = {};
+  #     token = "LKxvLef-6lshZS-taBOVQWWUZCSLa30eA5Bnuht2hfB"; # Use agentix
+  #     labels = [
+  #         "ubuntu-latest:docker://golang:1.26.6-alpine"
+  #         "ubuntu-22.04:docker://golang:1.26.6-alpine"
+  #         "ubuntu-20.04:docker://golang:1.26.6-alpine"
+  #         "ubuntu-latest:docker://node:26-alpine"
+  #         "ubuntu-22.04:docker://node:26-alpine"
+  #         "ubuntu-20.04:docker://node:26-alpine"
+  #     ];
+  #   };
+  # };
 }

@@ -19,6 +19,7 @@
       ../../system/service/seerr/seerr.nix
       ../../system/service/sonarr/sonarr.nix
       ../../system/service/uptime/uptime.nix
+      # ../../system/service/ollama/ollama.nix
       ../../system/virtualisation/docker/docker.nix
       ./hardware-configuration.nix
     ];
@@ -86,6 +87,7 @@
   # Define a user account. Don't forget to set a password with ‘passwd’.
   users.users.beauv = {
     isNormalUser = true;
+    linger = true;
     extraGroups = [ "wheel" "docker" ]; # Enable ‘sudo’ for the user.
     packages = with pkgs; [
       # Nothing yet
@@ -132,6 +134,7 @@
     80
     443
     2049
+    5544
     25565
   ];
   # networking.firewall.allowedUDPPorts = [ ... ];
