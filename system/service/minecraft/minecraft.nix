@@ -8,6 +8,7 @@
     declarative = true;
     dataDir = "/import/minecraft";
     serverProperties = {
+      white-list = false;
       server-port = 3002;
       difficulty = 2;
       gamemode = 0;
