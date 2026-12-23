@@ -32,6 +32,8 @@
   # Define on which hard drive you want to install Grub.
   boot.loader.grub.device = "/dev/sda"; # or "nodev" for efi only
 
+  boot.kernel.sysctl."fs.protected_hardlinks" = 0;
+
   networking.hostName = "bjvanbemmel"; # Define your hostname.
   networking.interfaces."ens19" = {
     ipv4.addresses = [
